@@ -1,0 +1,5 @@
+# Configuration for colcon build
+
+# Exported variables
+export COLCON_IGNORE=1
+export COLCON_CURRENT_PREFIX=`pwd`
